@@ -4,6 +4,8 @@ ProofGate turns an Entire-backed Change Passport into a reproducible engineering
 decision. The engine is deterministic: historical facts from Databricks may
 raise risk, but generated text can never change the verdict.
 
+See [ProofGate in Subramanya Rao’s portfolio](https://subramanya.tech/#proofgate) for the hackathon context.
+
 ## Live deployment
 
 - [ProofGate Control Room on Databricks Apps](https://proofgate-control-room-7474650058385243.aws.databricksapps.com/)
